@@ -2,4 +2,5 @@ If you have an idea for a talk you would like to see someone give at [Clojure/co
 
 Add your idea here!
 
-* 
+* How to introduce Clojure into your company
+* How to find the right Clojure library for your needs
