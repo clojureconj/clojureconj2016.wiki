@@ -35,7 +35,8 @@ Welcome to the clojureconj2016 wiki!
 * [Austin Double Decker Bus Tours](http://doubledeckeraustin.com/) - Great for Photographers,
 * [Boat Tours](http://www.capitalcruises.com/) - also rent canoes, standup paddles, kayaks,
 * [Red's Shooting Range](http://www.redsguns.com/) - Indoor Range, rent equipment and buy ammo,
-* [Pinball](http://www.pinballzarcade.com/) - 3 Locations in Austin/Buda,
+* [Pinball](http://www.pinballzarcade.com/) - 3 Locations in Austin/Buda.
+* [Hiking: Mt. Bonnell](https://rootsrated.com/austin-tx/hiking/mt-bonnell) - highest point in Austin with breathetaking views
 
 ### Getting around Austin
 * No Uber or Lift, but we have some alternatives: 
