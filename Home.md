@@ -5,16 +5,17 @@ Welcome to the clojureconj2016 wiki!
 ### Food & Drinks
 
 #### BBQ
-* [Cooper's](http://coopersbbqaustin.com/) - Large variety of meats, neat indoor seating.
-* [Stubbs](http://www.stubbsaustin.com/) - Live music and great BBQ
+* [Cooper's](http://coopersbbqaustin.com/) - Downtown, Large variety of meats, neat indoor seating.
+* [Uncle Billy's](http://www.unclebillysaustin.com/) - Not walkable but cab/ridesharing-able Great Ribs!
+* [Stubbs](http://www.stubbsaustin.com/) - Downtown, Live music and great BBQ
 
 #### Tex-Mex
-* [Iron Cactus](http://ironcactus.com/austin-downtown-mexican-restaurant/) - Great Fajitas and Margaritas!
-* [Chupacabra Cantina](http://www.chupacabracantina.com/) - Tasty tacos and beverages.
+* [Iron Cactus](http://ironcactus.com/austin-downtown-mexican-restaurant/) - Downtown, Great Fajitas and Margaritas!
+* [Chupacabra Cantina](http://www.chupacabracantina.com/) - Downtown, Tasty tacos and beverages.
 
 #### Great food and beverages
-* [Eurekas](http://www.eurekarestaurantgroup.com/) - Burgers, Beer and 45 Whiskeys. Prides itself on scratch made food.
-* [B.D. Rileys](https://bdrileys.com/) - Irish Pub and Restaurant, Corned Beef, Beer, Whiskey
+* [Eurekas](http://www.eurekarestaurantgroup.com/) - Downtown, Burgers, Beer and 45 Whiskeys. Prides itself on scratch made food.
+* [B.D. Rileys](https://bdrileys.com/) - Downtown, Irish Pub and Restaurant, Corned Beef, Beer, Whiskey
 
 ### Unique places
 * [Frank's](http://hotdogscoldbeer.com/) - Speciality hotdogs (including a legit Chicago Dog), vegan and gluten free options. 
@@ -22,6 +23,7 @@ Welcome to the clojureconj2016 wiki!
 
 ### Drinks
 * [Cu29](http://cu29cocktailbar.com/) - Nice place, not too loud. If you love Bacon, try the [HAWAIIAN ROSE](http://drinks.seriouseats.com/2013/08/brisket-infused-bourbon-turkey-gin-cu29-cocktail-bar-austin-texas-slideshow.html)
+* [Easy Tiger](http://easytigeraustin.com/) - Beer and Bake shop, nice outdoor seating.
 
 #### Vegan
 * list of [vegan friendly restaurants](https://lazysmurf.wordpress.com/austin-sxsw-vegan-guide/) - Alot of places are fairly vegan friendly
@@ -36,7 +38,7 @@ Welcome to the clojureconj2016 wiki!
 * [Pinball](http://www.pinballzarcade.com/) - 3 Locations in Austin/Buda,
 
 ### Getting around Austin
-* No Uber or Lift, but we have some alteratives: 
+* No Uber or Lift, but we have some alternatives: 
 * [FARE](http://www.ridefare.com/) 
 * [Ride Austin](http://www.rideaustin.com/#introducing-ride-austin)
 * [Fasten](https://fasten.com/) 
