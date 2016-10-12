@@ -30,12 +30,13 @@ Welcome to the clojureconj2016 wiki!
 
 * [State Capital](https://en.wikipedia.org/wiki/Texas_State_Capitol) - Iconic with beautiful interiors.
 * [Austin Duck Adventures](http://austinducks.com/) - A Bus .. that drives into the water! 
-* [Austin Double Decker Bus Tours](http://doubledeckeraustin.com/) - Great for Photographers
-* [Boat Tours](http://www.capitalcruises.com/) - also rent canoes, standup paddles, kayaks
-* [Red's Shooting Range](http://www.redsguns.com/) - Indoor Range, rent and buy ammo
-* [Pinball](http://www.pinballzarcade.com/) - 3 Locations in Austin/Buda
+* [Austin Double Decker Bus Tours](http://doubledeckeraustin.com/) - Great for Photographers,
+* [Boat Tours](http://www.capitalcruises.com/) - also rent canoes, standup paddles, kayaks,
+* [Red's Shooting Range](http://www.redsguns.com/) - Indoor Range, rent equipment and buy ammo,
+* [Pinball](http://www.pinballzarcade.com/) - 3 Locations in Austin/Buda,
 
 ### Getting around Austin
+* No Uber or Lift, but we have some alteratives: 
 * [FARE](http://www.ridefare.com/) 
 * [Ride Austin](http://www.rideaustin.com/#introducing-ride-austin)
 * [Fasten](https://fasten.com/) 
