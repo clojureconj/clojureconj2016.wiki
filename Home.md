@@ -33,6 +33,7 @@ Welcome to the clojureconj2016 wiki!
 * [Austin Double Decker Bus Tours](http://doubledeckeraustin.com/) - Great for Photographers
 * [Boat Tours](http://www.capitalcruises.com/) - also rent canoes, standup paddles, kayaks
 * [Red's Shooting Range](http://www.redsguns.com/) - Indoor Range, rent and buy ammo
+* [Pinball](http://www.pinballzarcade.com/) - 3 Locations in Austin/Buda
 
 ### Getting around Austin
 * [FARE](http://www.ridefare.com/) 
