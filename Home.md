@@ -1,6 +1,6 @@
-Welcome to the clojureconj2016 wiki!
+![](http://www.nationsonline.org/gallery/USA/Austin-Texas-Skyline-Lady-Bird-Lake.jpg)
 
-Welcome to Austin! 
+Welcome to the clojureconj2016 wiki!
 
 ### Food & Drinks
 
