@@ -45,7 +45,7 @@ Welcome to the clojureconj2016 wiki!
 * [Pinball](http://www.pinballzarcade.com/) - 3 Locations in Austin/Buda.
 * [Hiking: Mt. Bonnell](https://rootsrated.com/austin-tx/hiking/mt-bonnell) - highest point in Austin with breathtaking views
 * [Oasis Austin](http://oasis-austin.com/) - if you have a car, this is worth the drive. You won't believe you are in Texas anymore.
-* [Texas Hill Country](http://texaswinetrail.com/map) - if you have a car, 3-5 hours this is a treat. I've been to [Duchmans](http://texaswinetrail.com/wineries/duchman-family-winery).
+* [Texas Hill Country Wineries](http://texaswinetrail.com/map) - if you have a car, 3-5 hours this is a treat. I've been to [Duchmans](http://texaswinetrail.com/wineries/duchman-family-winery).
 
 ### Shopping
 * [Tears of Joy](http://www.tearsofjoysauces.com/) - downtown, Hot Sauce Shop
