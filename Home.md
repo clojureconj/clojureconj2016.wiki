@@ -29,6 +29,11 @@ Welcome to the clojureconj2016 wiki!
 #### Vegan
 * list of [vegan friendly restaurants](https://lazysmurf.wordpress.com/austin-sxsw-vegan-guide/) - Alot of places are fairly vegan friendly
 
+### Music
+
+#### Jazz
+* [Elephant Room](http://elephantroom.com) - About 3 blocks from the Hilton.
+
 ### Sights and Things to Do
 
 * [State Capital](https://en.wikipedia.org/wiki/Texas_State_Capitol) - Iconic with beautiful interiors.
