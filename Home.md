@@ -12,10 +12,14 @@ Welcome to the clojureconj2016 wiki!
 #### Tex-Mex
 * [Iron Cactus](http://ironcactus.com/austin-downtown-mexican-restaurant/) - Downtown, Great Fajitas and Margaritas!
 * [Chupacabra Cantina](http://www.chupacabracantina.com/) - Downtown, Tasty tacos and beverages.
+* [Chuys](https://www.chuys.com/) - driveable, Great drinks and make sure you get the creamy jalapeno salsa!
 
 #### Great food and beverages
 * [Eurekas](http://www.eurekarestaurantgroup.com/) - Downtown, Burgers, Beer and 45 Whiskeys. Prides itself on scratch made food.
 * [B.D. Rileys](https://bdrileys.com/) - Downtown, Irish Pub and Restaurant, Corned Beef, Beer, Whiskey
+
+#### Vegan
+* list of [vegan friendly restaurants](https://lazysmurf.wordpress.com/austin-sxsw-vegan-guide/) - Alot of places are fairly vegan friendly
 
 ### Unique places
 * [Frank's](http://hotdogscoldbeer.com/) - Speciality hotdogs (including a legit Chicago Dog), vegan and gluten free options. 
@@ -25,9 +29,6 @@ Welcome to the clojureconj2016 wiki!
 * [Cu29](http://cu29cocktailbar.com/) - Nice place, not too loud. If you love Bacon, try the [HAWAIIAN ROSE](http://drinks.seriouseats.com/2013/08/brisket-infused-bourbon-turkey-gin-cu29-cocktail-bar-austin-texas-slideshow.html)
 * [Gingerman](http://thegingerman.com/austin/) -  walkable, 50 unique beers on tap from around the world, literally a wall of taps!
 * [Easy Tiger](http://easytigeraustin.com/) - Beer and Bake shop, nice outdoor seating.
-
-#### Vegan
-* list of [vegan friendly restaurants](https://lazysmurf.wordpress.com/austin-sxsw-vegan-guide/) - Alot of places are fairly vegan friendly
 
 ### Music
 
