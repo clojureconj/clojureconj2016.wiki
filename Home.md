@@ -13,7 +13,7 @@ Welcome to the clojureconj2016 wiki!
 * [Iron Cactus](http://ironcactus.com/austin-downtown-mexican-restaurant/) - Downtown, Great Fajitas and Margaritas!
 * [Chupacabra Cantina](http://www.chupacabracantina.com/) - Downtown, Tasty tacos and beverages.
 * [Chuys](https://www.chuys.com/) - driveable, Great drinks and make sure you get the creamy jalapeno salsa!
-* [l Sol y La Luna](http://www.elsolylalunaaustin.com/) Downtown, great fresh, interior Mexican cuisine dishes.
+* [El Sol y La Luna](http://www.elsolylalunaaustin.com/) Downtown, great fresh, interior Mexican cuisine dishes.
 
 #### Great food and beverages
 * [Eurekas](http://www.eurekarestaurantgroup.com/) - Downtown, Burgers, Beer and 45 Whiskeys. Prides itself on scratch made food.
