@@ -13,6 +13,7 @@ Welcome to the clojureconj2016 wiki!
 * [Iron Cactus](http://ironcactus.com/austin-downtown-mexican-restaurant/) - Downtown, Great Fajitas and Margaritas!
 * [Chupacabra Cantina](http://www.chupacabracantina.com/) - Downtown, Tasty tacos and beverages.
 * [Chuys](https://www.chuys.com/) - driveable, Great drinks and make sure you get the creamy jalapeno salsa!
+* [l Sol y La Luna](http://www.elsolylalunaaustin.com/) Downtown, great fresh, interior Mexican cuisine dishes.
 
 #### Great food and beverages
 * [Eurekas](http://www.eurekarestaurantgroup.com/) - Downtown, Burgers, Beer and 45 Whiskeys. Prides itself on scratch made food.
@@ -39,11 +40,11 @@ Welcome to the clojureconj2016 wiki!
 
 * [State Capital](https://en.wikipedia.org/wiki/Texas_State_Capitol) - Iconic with beautiful interiors.
 * [Austin Duck Adventures](http://austinducks.com/) - A Bus .. that drives into the water! 
-* [Austin Double Decker Bus Tours](http://doubledeckeraustin.com/) - Great for Photographers,
-* [Boat Tours](http://www.capitalcruises.com/) - also rent canoes, standup paddles, kayaks,
-* [Red's Shooting Range](http://www.redsguns.com/) - Indoor Range, rent equipment and buy ammo,
+* [Austin Double Decker Bus Tours](http://doubledeckeraustin.com/) - Great for Photographers.
+* [Boat Tours](http://www.capitalcruises.com/) - also rent canoes, standup paddles, kayaks.
+* [Red's Shooting Range](http://www.redsguns.com/) - Indoor Range, rent equipment and buy ammo.
 * [Pinball](http://www.pinballzarcade.com/) - 3 Locations in Austin/Buda.
-* [Hiking: Mt. Bonnell](https://rootsrated.com/austin-tx/hiking/mt-bonnell) - highest point in Austin with breathtaking views
+* [Hiking: Mt. Bonnell](https://rootsrated.com/austin-tx/hiking/mt-bonnell) - highest point in Austin with breathtaking views.
 * [Oasis Austin](http://oasis-austin.com/) - if you have a car, this is worth the drive. You won't believe you are in Texas anymore.
 * [Texas Hill Country Wineries](http://texaswinetrail.com/map) - if you have a car, 3-5 hours this is a treat. I've been to [Duchmans](http://texaswinetrail.com/wineries/duchman-family-winery).
 
