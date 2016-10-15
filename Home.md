@@ -46,6 +46,10 @@ Welcome to the clojureconj2016 wiki!
 * [Hiking: Mt. Bonnell](https://rootsrated.com/austin-tx/hiking/mt-bonnell) - highest point in Austin with breathtaking views
 * [Oasis Austin](http://oasis-austin.com/) - if you have a car, this is worth the drive. You won't believe you are in Texas anymore.
 
+### Shopping
+* [Tears of Joy](http://www.tearsofjoysauces.com/) - downtown, Hot Sauce Shop
+* [Cowboy Boots](http://www.allensboots.com/boot-stores) - driveable, Go home with some boots :)
+
 ### Getting around Austin
 * No Uber or Lift, but we have some alternatives: 
 * [FARE](http://www.ridefare.com/) 
