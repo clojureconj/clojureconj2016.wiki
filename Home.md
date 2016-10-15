@@ -44,9 +44,12 @@ Welcome to the clojureconj2016 wiki!
 * [Boat Tours](http://www.capitalcruises.com/) - also rent canoes, standup paddles, kayaks.
 * [Red's Shooting Range](http://www.redsguns.com/) - Indoor Range, rent equipment and buy ammo.
 * [Pinball](http://www.pinballzarcade.com/) - 3 Locations in Austin/Buda.
+* [Hiking: Lady Bird Lake Trail](http://www.alltrails.com/trail/us/texas/the-trail-at-lady-bird-lake) - Dirt and Cement trails, great for runners.
 * [Hiking: Mt. Bonnell](https://rootsrated.com/austin-tx/hiking/mt-bonnell) - highest point in Austin with breathtaking views.
 * [Oasis Austin](http://oasis-austin.com/) - if you have a car, this is worth the drive. You won't believe you are in Texas anymore.
 * [Texas Hill Country Wineries](http://texaswinetrail.com/map) - if you have a car, 3-5 hours this is a treat. I've been to [Duchmans](http://texaswinetrail.com/wineries/duchman-family-winery).
+* [LBJ Presidential Library](http://www.lbjlibrary.org/) - driveable 
+
 
 ### Shopping
 * [Tears of Joy](http://www.tearsofjoysauces.com/) - downtown, Hot Sauce Shop
@@ -57,4 +60,6 @@ Welcome to the clojureconj2016 wiki!
 * [FARE](http://www.ridefare.com/) 
 * [Ride Austin](http://www.rideaustin.com/#introducing-ride-austin)
 * [Fasten](https://fasten.com/) 
+* [Car2go](https://www.car2go.com/US/en/) - rent a small car
+* [Austin BCycle](http://austinbcycle.com/) - rent a bike and return it to any of the 40 stations.
 * Use Google Maps to find Buses, use [Cap Metro App](http://www.capmetro.org/app/) to buy tickets.
