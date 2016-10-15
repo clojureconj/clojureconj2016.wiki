@@ -23,6 +23,7 @@ Welcome to the clojureconj2016 wiki!
 
 ### Drinks
 * [Cu29](http://cu29cocktailbar.com/) - Nice place, not too loud. If you love Bacon, try the [HAWAIIAN ROSE](http://drinks.seriouseats.com/2013/08/brisket-infused-bourbon-turkey-gin-cu29-cocktail-bar-austin-texas-slideshow.html)
+* [Gingerman](http://thegingerman.com/austin/) -  walkable, 50 unique beers on tap from around the world, literally a wall of taps!
 * [Easy Tiger](http://easytigeraustin.com/) - Beer and Bake shop, nice outdoor seating.
 
 #### Vegan
