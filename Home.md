@@ -24,17 +24,17 @@ Welcome to the clojureconj2016 wiki!
 
 ### Unique places
 * [Frank's](http://hotdogscoldbeer.com/) - Speciality hotdogs (including a legit Chicago Dog), vegan and gluten free options. 
-* [Casino El Camino](http://casinoelcamino.net/) - Burgers. Big ones
+* [Casino El Camino](http://casinoelcamino.net/) - Burgers. Big ones.
 
 ### Drinks
 * [Cu29](http://cu29cocktailbar.com/) - Nice place, not too loud. If you love Bacon, try the [HAWAIIAN ROSE](http://drinks.seriouseats.com/2013/08/brisket-infused-bourbon-turkey-gin-cu29-cocktail-bar-austin-texas-slideshow.html)
-* [Gingerman](http://thegingerman.com/austin/) -  walkable, 50 unique beers on tap from around the world, literally a wall of taps!
+* [Gingerman](http://thegingerman.com/austin/) -  walkable, 50 unique beers on tap from around the world, literally a wall of taps! Nice outdoor seating.
 * [Easy Tiger](http://easytigeraustin.com/) - Beer and Bake shop, nice outdoor seating.
 
 ### Music
 
-#### Jazz
-* [Elephant Room](http://elephantroom.com) - About 3 blocks from the Hilton.
+* [Elephant Room](http://elephantroom.com) - Jazz, About 3 blocks from the Hilton.
+* [Saxon Pub](http://thesaxonpub.com/) - Driveable/rideshare/bus, classic Austin place; great sound; lively; many popular acts play here
 
 ### Sights and Things to Do
 
