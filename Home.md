@@ -35,6 +35,7 @@ Welcome to the clojureconj2016 wiki!
 
 * [Elephant Room](http://elephantroom.com) - Jazz, About 3 blocks from the Hilton.
 * [Saxon Pub](http://thesaxonpub.com/) - Driveable/rideshare/bus, classic Austin place; great sound; lively; many popular acts play here
+* 6th Street, many bars up and down this street play live music.
 
 ### Sights and Things to Do
 
