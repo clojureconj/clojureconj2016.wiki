@@ -63,4 +63,4 @@ Welcome to the clojureconj2016 wiki!
 * [Fasten](https://fasten.com/) 
 * [Car2go](https://www.car2go.com/US/en/) - rent a small car
 * [Austin BCycle](http://austinbcycle.com/) - rent a bike and return it to any of the 40 stations.
-* Use Google Maps to find Buses, use [Cap Metro App](http://www.capmetro.org/app/) to buy tickets.
+* Use Google Maps to find Buses, use [Cap Metro App](http://www.capmetro.org/app/) to buy tickets. Buses also take exact change (bills/coins).
