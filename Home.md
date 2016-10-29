@@ -17,7 +17,7 @@ Welcome to the clojureconj2016 wiki!
 
 #### Breakfast 
 * [Slake](http://slakecafe.com/) - walkable, inexpensive, eggs/biscuts, breakfast tacos, baked goods
-* [Cafe Crepe of Austin](cafecrepeofaustin.com) - walkable, sweet, savory, breakfast 
+* [Cafe Crepe of Austin](http://cafecrepeofaustin.com) - walkable, sweet, savory, breakfast 
 * [Annie's Cafe](http://anniescafebar.com/) - walkable, breakfast, classics, reminds me of home cooking
 * [Austin Java](https://austinjava.com/locations/?city-hall) - walkable, coffee and breakfast
 * [The Hideout](http://www.hideouttheatre.com/coffeehouse) - walkable, Austin’s oldest independent coffee house, coffee and pastries
