@@ -15,6 +15,14 @@ Welcome to the clojureconj2016 wiki!
 * [Chuys](https://www.chuys.com/) - driveable, Great drinks and make sure you get the creamy jalapeno salsa!
 * [El Sol y La Luna](http://www.elsolylalunaaustin.com/) Downtown, great fresh, interior Mexican cuisine dishes.
 
+#### Breakfast 
+* [Slake](http://slakecafe.com/) - walkable, inexpensive, eggs/biscuts, breakfast tacos, baked goods
+* [Cafe Crepe of Austin](cafecrepeofaustin.com) - walkable, sweet, savory, breakfast 
+* [Annie's Cafe](http://anniescafebar.com/) - walkable, breakfast, classics, reminds me of home cooking
+* [Austin Java](https://austinjava.com/locations/?city-hall) - walkable, coffee and breakfast
+* [The Hideout](http://www.hideouttheatre.com/coffeehouse) - walkable, Austin’s oldest independent coffee house, coffee and pastries
+* [Houndstooth](http://www.houndstoothcoffee.com/) - Downtown location walkable, neat coffee house
+
 #### Great food and beverages
 * [Eurekas](http://www.eurekarestaurantgroup.com/) - Downtown, Burgers, Beer and 45 Whiskeys. Prides itself on scratch made food.
 * [B.D. Rileys](https://bdrileys.com/) - Downtown, Irish Pub and Restaurant, Corned Beef, Beer, Whiskey
@@ -65,3 +73,5 @@ Welcome to the clojureconj2016 wiki!
 * [Car2go](https://www.car2go.com/US/en/) - rent a small car
 * [Austin BCycle](http://austinbcycle.com/) - rent a bike and return it to any of the 40 stations.
 * Use Google Maps to find Buses, use [Cap Metro App](http://www.capmetro.org/app/) to buy tickets. Buses also take exact change (bills/coins).
+
+Thanks to the fine folks at [AustinClojure](https://www.meetup.com/Austin-Clojure-Meetup) for compiling this list.
