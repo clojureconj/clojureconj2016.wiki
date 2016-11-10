@@ -9,7 +9,7 @@ Welcome to the clojureconj2016 wiki!
 * [Uncle Billy's](http://www.unclebillysaustin.com/) - Not walkable but cab/ridesharing-able Great Ribs!
 * [Stubbs](http://www.stubbsaustin.com/) - Downtown, Live music and great BBQ
 * [Lambert's](http://www.lambertsaustin.com/) - Downtown, Pricey, but delicious gourmet BBQ
-* [The Salt Lick](http://saltlickbbq.com/) - Driftwood (30 minute drive), Epic open pit BBQ in the heart of beautiful Central Texas Hill Country.
+* [The Salt Lick](http://saltlickbbq.com/) - Driftwood (30 minute drive), Epic open pit BBQ in the heart of beautiful Central Texas hill country.
 
 #### Tex-Mex
 * [Iron Cactus](http://ironcactus.com/austin-downtown-mexican-restaurant/) - Downtown, Great Fajitas and Margaritas!
