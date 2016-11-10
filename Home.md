@@ -39,6 +39,9 @@ Welcome to the clojureconj2016 wiki!
 * [Gingerman](http://thegingerman.com/austin/) -  walkable, 50 unique beers on tap from around the world, literally a wall of taps! Nice outdoor seating.
 * [Easy Tiger](http://easytigeraustin.com/) - Beer and Bake shop, nice outdoor seating.
 
+### Coffee
+* [Houndstooth](http://www.houndstoothcoffee.com/contact/) - Excellent coffee, some of the best in town. Walkable from the convention center. 
+
 ### Music
 
 * [Elephant Room](http://elephantroom.com) - Jazz, About 3 blocks from the Hilton.
