@@ -32,6 +32,9 @@ Welcome to the clojureconj2016 wiki!
 #### Vegan
 * list of [vegan friendly restaurants](https://lazysmurf.wordpress.com/austin-sxsw-vegan-guide/) - Alot of places are fairly vegan friendly
 
+#### Pizza
+* [Death Metal Pizza](http://www.hoeksdeathmetalpizza.com/) - Pizza! Death Metal!
+
 ### Unique places
 * [Frank's](http://hotdogscoldbeer.com/) - Speciality hotdogs (including a legit Chicago Dog), vegan and gluten free options. 
 * [Casino El Camino](http://casinoelcamino.net/) - Burgers. Big ones.
