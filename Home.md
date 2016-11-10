@@ -24,6 +24,7 @@ Welcome to the clojureconj2016 wiki!
 * [Austin Java](https://austinjava.com/locations/?city-hall) - walkable, coffee and breakfast
 * [The Hideout](http://www.hideouttheatre.com/coffeehouse) - walkable, Austin’s oldest independent coffee house, coffee and pastries
 * [Houndstooth](http://www.houndstoothcoffee.com/) - Downtown location walkable, neat coffee house
+* [Counter Cafe](http://countercafe.com) - breakfast, lunch, dinner - featured in [Guy Fieri's "Diners, Drive-Ins, and Dives"](http://www.dinersdriveinsdiveslocations.com/counter-cafe-texas.html)
 
 #### Great food and beverages
 * [Eurekas](http://www.eurekarestaurantgroup.com/) - Downtown, Burgers, Beer and 45 Whiskeys. Prides itself on scratch made food.
@@ -34,6 +35,7 @@ Welcome to the clojureconj2016 wiki!
 
 #### Pizza
 * [Death Metal Pizza](http://www.hoeksdeathmetalpizza.com/) - Pizza! Death Metal!
+* [Via 313](http://via313.com) and [Home Slice Pizza](http://homeslicepizza.com) - The Top Two [best pizza in Texas](http://www.onlyinyourstate.com/texas/12-pizza-joints-tx/)!
 
 ### Unique places
 * [Frank's](http://hotdogscoldbeer.com/) - Speciality hotdogs (including a legit Chicago Dog), vegan and gluten free options. 
