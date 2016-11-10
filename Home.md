@@ -38,9 +38,10 @@ Welcome to the clojureconj2016 wiki!
 * [Cu29](http://cu29cocktailbar.com/) - Nice place, not too loud. If you love Bacon, try the [HAWAIIAN ROSE](http://drinks.seriouseats.com/2013/08/brisket-infused-bourbon-turkey-gin-cu29-cocktail-bar-austin-texas-slideshow.html)
 * [Gingerman](http://thegingerman.com/austin/) -  walkable, 50 unique beers on tap from around the world, literally a wall of taps! Nice outdoor seating.
 * [Easy Tiger](http://easytigeraustin.com/) - Beer and Bake shop, nice outdoor seating.
+* [Rainey Street](https://www.google.com/maps/place/Rainey+St,+Austin,+TX+78701/@30.2614054,-97.740771,17z/data=!4m5!3m4!1s0x8644b5abd2d6eecb:0x681ac69d804a2038!8m2!3d30.2579117!4d-97.7390973) - Walkable. A dozen or so bars all in a row. 
 
 ### Coffee
-* [Houndstooth](http://www.houndstoothcoffee.com/contact/) - Excellent coffee, some of the best in town. Walkable from the convention center. 
+* [Houndstooth](http://www.houndstoothcoffee.com/contact/) - Walkable. Excellent coffee, some of the best in town.
 
 ### Music
 
