@@ -52,6 +52,6 @@ This wiki page is for suggestions for Clojure/conj 2016 "Unsessions". Unsessions
 
 * **Hosted by:** Nola
 * **Description:** ClojureBridge has currently 4 different workshop projects, come and see demos of each and help brainstorm more ideas for fun projects. 
-* **Interest:** Add your ID here if interested
+* **Interest:** 
 
 ---
