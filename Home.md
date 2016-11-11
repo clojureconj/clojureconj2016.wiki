@@ -76,13 +76,14 @@ Welcome to the clojureconj2016 wiki!
 * [Cowboy Boots](http://www.allensboots.com/boot-stores) - driveable, Go home with some boots :)
 
 ### Getting around Austin
-* No Uber or Lift, but we have some alternatives: 
+No Uber or Lyft, but we have many quality alternatives:
+
+* [Fasten](https://fasten.com/) - Ride sharing 
+* [FARE](http://www.ridefare.com/) - Ride sharing
+* [Ride Austin](http://www.rideaustin.com/#introducing-ride-austin) - Non-profit Ride Sharing app that benefits local charities, not the best UX historically, but definitely a good cause.
 * [AustinCab](http://www.austincab.com/) - (512) 478-2222 
-* [FARE](http://www.ridefare.com/) 
-* [Ride Austin](http://www.rideaustin.com/#introducing-ride-austin)
-* [Fasten](https://fasten.com/) 
 * [Car2go](https://www.car2go.com/US/en/) - rent a small car
-* [Austin BCycle](http://austinbcycle.com/) - rent a bike and return it to any of the 40 stations.
+* [Austin BCycle](http://austinbcycle.com/) - rent a bike and return it to any of the 40 stations. Great option for getting around downtown.
 * Use Google Maps to find Buses, use [Cap Metro App](http://www.capmetro.org/app/) to buy tickets. Buses also take exact change (bills/coins).
 
 Thanks to the fine folks at [AustinClojure](https://www.meetup.com/Austin-Clojure-Meetup) for compiling this list.
