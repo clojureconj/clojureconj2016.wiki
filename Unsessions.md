@@ -55,3 +55,21 @@ This wiki page is for suggestions for Clojure/conj 2016 "Unsessions". Unsessions
 * **Interest:** 
 
 ---
+
+<a name="softwareengineeringsupportforscientists"/>
+## Software engineering support for scientists
+
+* **Hosted by:** Will Byrd
+* **Description:** I've been working with biochemists at Stanford and Harvard, providing pro bono software engineering help for their research on glycobiology, which I hope will eventually help my friends and their son (http://matt.might.net/articles/my-sons-killer/).  I've learned that many labs doing biomedical research--even at prestigious universities--are in desperate need of even basic software engineering expertise.  I suspect others in the Clojure community may be interested in sharing their skills to quicken the pace of biomedical research. 
+* **Interest:** 
+
+---
+
+<a name="diynanotech"/>
+## DIY Nanotech
+
+* **Hosted by:** Will Byrd
+* **Description:** My father, my friend Tom, and I are building a scanning tunneling microscope (STM) that is capable of resolving individual atoms.  Our STM is based on a low-cost design by Dan Berard (https://dberard.com/home-built-stm/).  We're hoping to not only image surfaces at atomic resolutions, but to also move atoms around.  If you are interested, you could build your own STM with us!  Image atoms!  Move atoms!  Build a space elevator in your apartment!  (Results may vary...)
+* **Interest:** 
+
+---
