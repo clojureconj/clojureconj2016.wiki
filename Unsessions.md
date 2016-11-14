@@ -34,7 +34,7 @@ This wiki page is for suggestions for Clojure/conj 2016 "Unsessions". Unsessions
 
 * **Hosted by:** Richard Möhn
 * **Description:** I will take 15 minutes to tell you the story of Norbert the engineer who engineered his altruism. He starts out by stating the problem X: **How can I maximally and measurably improve the lives of other people with the resources I have and in a way that fits with my life?** Norbert applies engineering principles to solve this problem and take action. (Hint: The solution will be far from “exchange the lightbulbs in my house”, “volunteer with filling sandbags for hurricane damage prevention”, or “donate to the Salvation Army”.) Then you'll join in: together we will see how to branch out from Norbert's story to find solutions to X for everyone individually. Let's put the Clojure community in the lead for more altruism in tech!
-* **Interest:** 
+* **Interest:** Michael Cameron
 
 ---
 
@@ -43,7 +43,7 @@ This wiki page is for suggestions for Clojure/conj 2016 "Unsessions". Unsessions
 
 * **Hosted by:** Lei Wang
 * **Description:** Did you try to write API document and keep it up to date? Did you try to write one API for web application and native mobile apps? GraphQL might be the answer for you. With GraphQL you will have introspection system for your API, and you will be able to use same API for all your clients without over-fetching or under-fetching. Even better, it will provide you a type system for your API, you will get all the benefits of a typical type system like static type checking.
-* **Interest:** 
+* **Interest:** Michael Cameron
 
 ---
 
@@ -70,7 +70,7 @@ This wiki page is for suggestions for Clojure/conj 2016 "Unsessions". Unsessions
 
 * **Hosted by:** Will Byrd
 * **Description:** My father, my friend Tom, and I are building a scanning tunneling microscope (STM) that is capable of resolving individual atoms.  Our STM is based on a low-cost design by Dan Berard (https://dberard.com/home-built-stm/).  We're hoping to not only image surfaces at atomic resolutions, but to also move atoms around.  If you are interested, you could build your own STM with us!  Image atoms!  Move atoms!  Build a space elevator in your apartment!  (Results may vary...)
-* **Interest:** 
+* **Interest:** Michael Cameron
 
 ---
 
