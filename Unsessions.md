@@ -55,7 +55,7 @@ First half of the session will be presentation about GraphQL and graphql-clj, se
 
 * **Hosted by:** Nola
 * **Description:** ClojureBridge has currently 4 different workshop projects, come and see demos of each and help brainstorm more ideas for fun projects. 
-* **Interest:** 
+* **Interest:** @spicytango
 
 ---
 
