@@ -86,3 +86,10 @@ First half of the session will be presentation about GraphQL and graphql-clj, se
 * **Interest:** J.W. Koelewijn, patfogarty
 
 ---
+
+## Cryptography & Security
+
+* **Hosted by:** Michael Swieton
+* **Description:** I've long been interested in cryptography and its uses and misuses, and security and mishaps. I'd enjoy chatting about security-related topics ranging from what the different cryptographic primitives are for (hashes, password hashes, public/private keypairs, etc), and all of the security pitfalls outside of software and in the real world (including things like side-channel attacks, social engineering and famous heists.) This will be a fun and casual chat that is not clojure-specific.
+
+* **Interest:**
