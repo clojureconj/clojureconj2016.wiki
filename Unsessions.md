@@ -73,3 +73,13 @@ This wiki page is for suggestions for Clojure/conj 2016 "Unsessions". Unsessions
 * **Interest:** 
 
 ---
+
+<a name="building-composable-abstractions-workshop"/>
+## Building Composable Abstractions Workshop
+
+* **Hosted by:** Eric Normand
+* **Description:** This is going to be a workshop-style session where we take a domain you're interested and know something about and turn it into an abstraction using the step-by-step process from Eric Normand's talk. Bring your domain problem and we'll go through the steps. 1. Physical metaphor 2. Construction of meaning 3. Implementation
+
+* **Interest:** Add your ID here if interested
+
+---
