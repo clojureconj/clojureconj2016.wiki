@@ -43,6 +43,9 @@ This wiki page is for suggestions for Clojure/conj 2016 "Unsessions". Unsessions
 
 * **Hosted by:** Lei Wang
 * **Description:** Did you try to write API document and keep it up to date? Did you try to write one API for web application and native mobile apps? GraphQL might be the answer for you. With GraphQL you will have introspection system for your API, and you will be able to use same API for all your clients without over-fetching or under-fetching. Even better, it will provide you a type system for your API, you will get all the benefits of a typical type system like static type checking.
+
+First half of the session will be presentation about GraphQL and graphql-clj, second half will be live demo and hands on workshop to get you started with GraphQL in about 15 minutes. 
+
 * **Interest:** Michael Cameron
 
 ---
