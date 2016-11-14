@@ -70,7 +70,7 @@ This wiki page is for suggestions for Clojure/conj 2016 "Unsessions". Unsessions
 
 * **Hosted by:** Will Byrd
 * **Description:** My father, my friend Tom, and I are building a scanning tunneling microscope (STM) that is capable of resolving individual atoms.  Our STM is based on a low-cost design by Dan Berard (https://dberard.com/home-built-stm/).  We're hoping to not only image surfaces at atomic resolutions, but to also move atoms around.  If you are interested, you could build your own STM with us!  Image atoms!  Move atoms!  Build a space elevator in your apartment!  (Results may vary...)
-* **Interest:** Michael Cameron
+* **Interest:** Michael Cameron, J.W. Koelewijn
 
 ---
 
@@ -80,6 +80,6 @@ This wiki page is for suggestions for Clojure/conj 2016 "Unsessions". Unsessions
 * **Hosted by:** Eric Normand
 * **Description:** This is going to be a workshop-style session where we take a domain you're interested and know something about and turn it into an abstraction using the step-by-step process from Eric Normand's talk. Bring your domain problem and we'll go through the steps. 1. Physical metaphor 2. Construction of meaning 3. Implementation
 
-* **Interest:** Add your ID here if interested
+* **Interest:** J.W. Koelewijn
 
 ---
