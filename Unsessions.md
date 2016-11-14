@@ -93,3 +93,13 @@ First half of the session will be presentation about GraphQL and graphql-clj, se
 * **Description:** I've long been interested in cryptography and its uses and misuses, and security and mishaps. I'd enjoy chatting about security-related topics ranging from what the different cryptographic primitives are for (hashes, password hashes, public/private keypairs, etc), and all of the security pitfalls outside of software and in the real world (including things like side-channel attacks, social engineering and famous heists.) This will be a fun and casual chat that is not clojure-specific.
 
 * **Interest:**
+
+
+---
+
+## Embedded Clojure and Lisps
+
+* **Hosted by:** Hunter Hutchinson
+* **Description:** There are many efficient powerful microprocessors used for robotics and embedded electronics.  There are a large number of extremely cheap ($5 to $30) development boards useful for robotics and "IOT" applications which can run a JVM or NodeJS on Linux, therefore hosting clojure.  Additionally there are many very effecient embedded Scheme compilers and interpreters for MCUs like ARM, Atmel AVR, ESP8266 and PIC.  Please bring your hardware and show off.  Let's discuss what people have done and hope to do with embedded lisps.
+
+* **Interest:**
