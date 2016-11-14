@@ -61,7 +61,7 @@ This wiki page is for suggestions for Clojure/conj 2016 "Unsessions". Unsessions
 
 * **Hosted by:** Will Byrd
 * **Description:** I've been working with biochemists at Stanford and Harvard, providing pro bono software engineering help for their research on glycobiology, which I hope will eventually help my friends and their son (http://matt.might.net/articles/my-sons-killer/).  I've learned that many labs doing biomedical research--even at prestigious universities--are in desperate need of even basic software engineering expertise.  I suspect others in the Clojure community may be interested in sharing their skills to quicken the pace of biomedical research. 
-* **Interest:** 
+* **Interest:** Marshall Thompson
 
 ---
 
