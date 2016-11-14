@@ -34,7 +34,7 @@ This wiki page is for suggestions for Clojure/conj 2016 "Unsessions". Unsessions
 
 * **Hosted by:** Richard Möhn
 * **Description:** I will take 15 minutes to tell you the story of Norbert the engineer who engineered his altruism. He starts out by stating the problem X: **How can I maximally and measurably improve the lives of other people with the resources I have and in a way that fits with my life?** Norbert applies engineering principles to solve this problem and take action. (Hint: The solution will be far from “exchange the lightbulbs in my house”, “volunteer with filling sandbags for hurricane damage prevention”, or “donate to the Salvation Army”.) Then you'll join in: together we will see how to branch out from Norbert's story to find solutions to X for everyone individually. Let's put the Clojure community in the lead for more altruism in tech!
-* **Interest:** Michael Cameron
+* **Interest:** Michael Cameron, tdaudelin
 
 ---
 
@@ -61,7 +61,7 @@ This wiki page is for suggestions for Clojure/conj 2016 "Unsessions". Unsessions
 
 * **Hosted by:** Will Byrd
 * **Description:** I've been working with biochemists at Stanford and Harvard, providing pro bono software engineering help for their research on glycobiology, which I hope will eventually help my friends and their son (http://matt.might.net/articles/my-sons-killer/).  I've learned that many labs doing biomedical research--even at prestigious universities--are in desperate need of even basic software engineering expertise.  I suspect others in the Clojure community may be interested in sharing their skills to quicken the pace of biomedical research. 
-* **Interest:** Marshall Thompson
+* **Interest:** Marshall Thompson, tdaudelin
 
 ---
 
