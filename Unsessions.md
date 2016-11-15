@@ -73,7 +73,7 @@ First half of the session will be presentation about GraphQL and graphql-clj, se
 
 * **Hosted by:** Will Byrd
 * **Description:** My father, my friend Tom, and I are building a scanning tunneling microscope (STM) that is capable of resolving individual atoms.  Our STM is based on a low-cost design by Dan Berard (https://dberard.com/home-built-stm/).  We're hoping to not only image surfaces at atomic resolutions, but to also move atoms around.  If you are interested, you could build your own STM with us!  Image atoms!  Move atoms!  Build a space elevator in your apartment!  (Results may vary...)
-* **Interest:** Michael Cameron, J.W. Koelewijn, eggsyntax, patfogarty
+* **Interest:** Michael Cameron, jwkoelewijn, eggsyntax, patfogarty
 
 ---
 
@@ -83,7 +83,7 @@ First half of the session will be presentation about GraphQL and graphql-clj, se
 * **Hosted by:** Eric Normand
 * **Description:** This is going to be a workshop-style session where we take a domain you're interested and know something about and turn it into an abstraction using the step-by-step process from Eric Normand's talk. Bring your domain problem and we'll go through the steps. 1. Physical metaphor 2. Construction of meaning 3. Implementation
 
-* **Interest:** J.W. Koelewijn, patfogarty, @spicytango, @dschmudde
+* **Interest:** jwkoelewijn, patfogarty, @spicytango, @dschmudde
 
 ---
 
@@ -92,7 +92,7 @@ First half of the session will be presentation about GraphQL and graphql-clj, se
 * **Hosted by:** Michael Swieton
 * **Description:** I've long been interested in cryptography and its uses and misuses, and security and mishaps. I'd enjoy chatting about security-related topics ranging from what the different cryptographic primitives are for (hashes, password hashes, public/private keypairs, etc), and all of the security pitfalls outside of software and in the real world (including things like side-channel attacks, social engineering and famous heists.) This will be a fun and casual chat that is not clojure-specific.
 
-* **Interest:**
+* **Interest:** jwkoelewijn
 
 
 ---
