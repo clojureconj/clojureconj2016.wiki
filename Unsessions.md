@@ -103,3 +103,13 @@ First half of the session will be presentation about GraphQL and graphql-clj, se
 * **Description:** There are many efficient powerful microprocessors used for robotics and embedded electronics.  There are a large number of extremely cheap ($5 to $30) development boards useful for robotics and "IOT" applications which can run a JVM or NodeJS on Linux, therefore hosting clojure.  Additionally there are many very effecient embedded Scheme compilers and interpreters for MCUs like ARM, Atmel AVR, ESP8266 and PIC.  Please bring your hardware and show off.  Let's discuss what people have done and hope to do with embedded lisps.
 
 * **Interest:**: @dschmudde
+
+---
+
+<a name="zprint"/>
+## Pretty print your Clojure(script) code and data with zprint
+
+* **Hosted by:** Kim Kinnear
+* **Description:** Do you care how your code looks?  Would you like to see more of your code in your editor window, and have it still look good?  Come hear about zprint, a new pretty printing library for Clojure and Clojurescript code and data. I'll spend a few minutes at the beginning showing you what zprint can do for you and pointing out some of its useful features that you might miss. I will also briefly discuss how to configure it (and how to figure out what you configured).  After that, I'll be soliciting input about how you think Clojure(script) code should look and be collecting ideas for future improvements to zprint.
+
+* **Interest:** Add your ID here if interested
