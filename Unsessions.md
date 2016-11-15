@@ -113,3 +113,12 @@ First half of the session will be presentation about GraphQL and graphql-clj, se
 * **Description:** Do you care how your code looks?  Would you like to see more of your code in your editor window, and have it still look good?  Come hear about zprint, a new pretty printing library for Clojure and Clojurescript code and data. I'll spend a few minutes at the beginning showing you what zprint can do for you and pointing out some of its useful features that you might miss. I will also briefly discuss how to configure it (and how to figure out what you configured).  After that, I'll be soliciting input about how you think Clojure(script) code should look and be collecting ideas for future improvements to zprint.
 
 * **Interest:** Add your ID here if interested
+
+---
+
+<a name="zetawar"/>
+## Writing bots for Zetawar
+
+* **Hosted by:** David Whittington
+* **Description:** [Zetawar](http://www.zetawar.com/) is a turn based strategy game implemented in ClojureScript as a single page web application. Come learn about the architecture of Zetawar and how to write your own Zetawar AI bots.
+* **Interest:** Add your ID here if interested
