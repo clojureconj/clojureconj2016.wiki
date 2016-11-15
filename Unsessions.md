@@ -34,7 +34,7 @@ This wiki page is for suggestions for Clojure/conj 2016 "Unsessions". Unsessions
 
 * **Hosted by:** Richard Möhn
 * **Description:** I will take 15 minutes to tell you the story of Norbert the engineer who engineered his altruism. He starts out by stating the problem X: **How can I maximally and measurably improve the lives of other people with the resources I have and in a way that fits with my life?** Norbert applies engineering principles to solve this problem and take action. (Hint: The solution will be far from “exchange the lightbulbs in my house”, “volunteer with filling sandbags for hurricane damage prevention”, or “donate to the Salvation Army”.) Then you'll join in: together we will see how to branch out from Norbert's story to find solutions to X for everyone individually. Let's put the Clojure community in the lead for more altruism in tech!
-* **Interest:** Michael Cameron, tdaudelin, eggsyntax, patfogarty, eigenhombre
+* **Interest:** Michael Cameron, tdaudelin, eggsyntax, patfogarty, eigenhombre, @dschmudde
 
 ---
 
@@ -83,7 +83,7 @@ First half of the session will be presentation about GraphQL and graphql-clj, se
 * **Hosted by:** Eric Normand
 * **Description:** This is going to be a workshop-style session where we take a domain you're interested and know something about and turn it into an abstraction using the step-by-step process from Eric Normand's talk. Bring your domain problem and we'll go through the steps. 1. Physical metaphor 2. Construction of meaning 3. Implementation
 
-* **Interest:** J.W. Koelewijn, patfogarty, @spicytango
+* **Interest:** J.W. Koelewijn, patfogarty, @spicytango, @dschmudde
 
 ---
 
@@ -102,4 +102,4 @@ First half of the session will be presentation about GraphQL and graphql-clj, se
 * **Hosted by:** Hunter Hutchinson
 * **Description:** There are many efficient powerful microprocessors used for robotics and embedded electronics.  There are a large number of extremely cheap ($5 to $30) development boards useful for robotics and "IOT" applications which can run a JVM or NodeJS on Linux, therefore hosting clojure.  Additionally there are many very effecient embedded Scheme compilers and interpreters for MCUs like ARM, Atmel AVR, ESP8266 and PIC.  Please bring your hardware and show off.  Let's discuss what people have done and hope to do with embedded lisps.
 
-* **Interest:**
+* **Interest:**: @dschmudde
