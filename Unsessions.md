@@ -83,7 +83,7 @@ First half of the session will be presentation about GraphQL and graphql-clj, se
 * **Hosted by:** Eric Normand
 * **Description:** This is going to be a workshop-style session where we take a domain you're interested and know something about and turn it into an abstraction using the step-by-step process from Eric Normand's talk. Bring your domain problem and we'll go through the steps. 1. Physical metaphor 2. Construction of meaning 3. Implementation
 
-* **Interest:** jwkoelewijn, patfogarty, @spicytango, @dschmudde, @clojuregeek
+* **Interest:** jwkoelewijn, patfogarty, @spicytango, @dschmudde, @clojuregeek, @gdeer81
 
 ---
 
