@@ -95,7 +95,7 @@ No Uber or Lyft, but we have many quality alternatives:
 * [FARE](http://www.ridefare.com/) - Ride sharing
 * [Ride Austin](http://www.rideaustin.com/#introducing-ride-austin) - Non-profit Ride Sharing app that benefits local charities. Not the best UX historically, but definitely a good cause.
 * [AustinCab](http://www.austincab.com/) - (512) 478-2222 
-* [Car2go](https://www.car2go.com/US/en/) - rent a small car
+* [Car2go](https://www.car2go.com/US/en/) - rent a small car, on-street parking costs you nothing!
 * [Austin BCycle](http://austinbcycle.com/) - rent a bike and return it to any of the 40 stations. Great option for getting around downtown.
 * Use Google Maps to find Buses, use [Cap Metro App](http://www.capmetro.org/app/) to buy tickets. Buses also take exact change (bills/coins).
 
