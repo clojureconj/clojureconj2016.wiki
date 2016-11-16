@@ -34,7 +34,7 @@ Google to find their current locations, also can check on twitter!
 * [The Hideout](http://www.hideouttheatre.com/coffeehouse) - walkable, Austin’s oldest independent coffee house, coffee and pastries
 * [Houndstooth](http://www.houndstoothcoffee.com/) - Downtown location walkable, neat coffee house
 * [Counter Cafe](http://countercafe.com) - breakfast, lunch, dinner - featured in [Guy Fieri's "Diners, Drive-Ins, and Dives"](http://www.dinersdriveinsdiveslocations.com/counter-cafe-texas.html)
-* [Voodoo Doughnuts](http://voodoodoughnut.com/voodoo-doughnut-locations.php#austin) - Doughnuts!
+* [Voodoo Doughnuts](http://voodoodoughnut.com/voodoo-doughnut-locations.php#austin) - Doughnuts! on 6th street!
 
 #### Great food and beverages
 * [Eurekas](http://www.eurekarestaurantgroup.com/) - Downtown, Burgers, Beer and 45 Whiskeys. Prides itself on scratch made food.
