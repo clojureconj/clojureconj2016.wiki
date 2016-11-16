@@ -34,6 +34,7 @@ Google to find their current locations, also can check on twitter!
 * [The Hideout](http://www.hideouttheatre.com/coffeehouse) - walkable, Austin’s oldest independent coffee house, coffee and pastries
 * [Houndstooth](http://www.houndstoothcoffee.com/) - Downtown location walkable, neat coffee house
 * [Counter Cafe](http://countercafe.com) - breakfast, lunch, dinner - featured in [Guy Fieri's "Diners, Drive-Ins, and Dives"](http://www.dinersdriveinsdiveslocations.com/counter-cafe-texas.html)
+* [Voodoo Doughnuts](http://voodoodoughnut.com/voodoo-doughnut-locations.php#austin) - Doughnuts!
 
 #### Great food and beverages
 * [Eurekas](http://www.eurekarestaurantgroup.com/) - Downtown, Burgers, Beer and 45 Whiskeys. Prides itself on scratch made food.
@@ -45,6 +46,7 @@ Google to find their current locations, also can check on twitter!
 #### Pizza
 * [Death Metal Pizza](http://www.hoeksdeathmetalpizza.com/) - Pizza! Death Metal!
 * [Via 313](http://via313.com) and [Home Slice Pizza](http://homeslicepizza.com) - The Top Two [best pizza in Texas](http://www.onlyinyourstate.com/texas/12-pizza-joints-tx/)!
+* [Gino's East](http://www.ginoseast.com/locations/austin#home) - straight from Chicago to Austin's 6th street, get the sausage :) 
 
 ### Unique places
 * [Frank's](http://hotdogscoldbeer.com/) - Speciality hotdogs (including a legit Chicago Dog), vegan and gluten free options. 
