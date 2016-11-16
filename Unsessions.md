@@ -121,4 +121,4 @@ First half of the session will be presentation about GraphQL and graphql-clj, se
 
 * **Hosted by:** David Whittington
 * **Description:** [Zetawar](http://www.zetawar.com/) is a turn based strategy game implemented in ClojureScript as a single page web application. Come learn about the architecture of Zetawar and how to write your own Zetawar AI bots.
-* **Interest:** Add your ID here if interested
+* **Interest:** @rmoehn
