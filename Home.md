@@ -48,7 +48,14 @@ Google to find their current locations, also can check on twitter!
 #### Pizza
 * [Death Metal Pizza](http://www.hoeksdeathmetalpizza.com/) - Pizza! Death Metal!
 * [Via 313](http://via313.com) and [Home Slice Pizza](http://homeslicepizza.com) - The Top Two [best pizza in Texas](http://www.onlyinyourstate.com/texas/12-pizza-joints-tx/)!
-* [Gino's East](http://www.ginoseast.com/locations/austin#home) - straight from Chicago to Austin's 6th street, get the sausage :) 
+* [Gino's East](http://www.ginoseast.com/locations/austin#home) - straight from Chicago to Austin's 6th street, get the sausage :)
+
+#### Kosher
+[List of kosher places in Austin](http://www.chabadaustin.com/kosher-in-austin.html):
+* H.E.B. Kosher Store, 7025 Village Center, 512-502-8445 (Hot sandwiches and catering available)
+* [Joe Bob's BBQ](www.joebobsbbq.com): Kosher BBQ food truck - check the website for opening hours.
+* Randall's - Kosher Bakery, 5311 Balcones Dr. (Fresh bagels, Pastries and cakes)
+
 
 ### Unique places
 * [Frank's](http://hotdogscoldbeer.com/) - Speciality hotdogs (including a legit Chicago Dog), vegan and gluten free options. 
