@@ -73,7 +73,7 @@ First half of the session will be presentation about GraphQL and graphql-clj, se
 
 * **Hosted by:** Will Byrd
 * **Description:** My father, my friend Tom, and I are building a scanning tunneling microscope (STM) that is capable of resolving individual atoms.  Our STM is based on a low-cost design by Dan Berard (https://dberard.com/home-built-stm/).  We're hoping to not only image surfaces at atomic resolutions, but to also move atoms around.  If you are interested, you could build your own STM with us!  Image atoms!  Move atoms!  Build a space elevator in your apartment!  (Results may vary...)
-* **Interest:** Michael Cameron, jwkoelewijn, eggsyntax, patfogarty, @chopmo, @colinfleming
+* **Interest:** Michael Cameron, jwkoelewijn, eggsyntax, patfogarty, @chopmo, @colinfleming, @erewhon
 
 ---
 
