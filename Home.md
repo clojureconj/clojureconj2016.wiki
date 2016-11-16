@@ -42,6 +42,7 @@ Google to find their current locations, also can check on twitter!
 
 #### Vegan
 * list of [vegan friendly restaurants](https://lazysmurf.wordpress.com/austin-sxsw-vegan-guide/) - Alot of places are fairly vegan friendly
+* [Vegan Guide to Austin](http://www.redhotvegans.com/)
 
 #### Pizza
 * [Death Metal Pizza](http://www.hoeksdeathmetalpizza.com/) - Pizza! Death Metal!
