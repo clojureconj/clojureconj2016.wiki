@@ -19,7 +19,7 @@ Google to find their current locations, also can check on twitter!
 * [Stubbs](http://www.stubbsaustin.com/) - Downtown, Live music and great BBQ
 * [Lambert's](http://www.lambertsaustin.com/) - Downtown, Pricey, but delicious gourmet BBQ
 * [The Salt Lick](http://saltlickbbq.com/) - Driftwood (30 minute drive), Epic open pit BBQ in the heart of beautiful Central Texas hill country.
-* [Ironworks](http://ironworksbbq.com/) - Good BBQ, walkable
+* [Iron Works](http://ironworksbbq.com/) - Good BBQ, walkable
 
 #### Tex-Mex
 * [Iron Cactus](http://ironcactus.com/austin-downtown-mexican-restaurant/) - Downtown, Great Fajitas and Margaritas!
