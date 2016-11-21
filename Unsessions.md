@@ -46,7 +46,7 @@ This wiki page is for suggestions for Clojure/conj 2016 "Unsessions". Unsessions
 
 First half of the session will be presentation about GraphQL and graphql-clj, second half will be live demo and hands on workshop to get you started with GraphQL in about 15 minutes. 
 
-* **Interest:** Michael Cameron, patfogarty, @chopmo
+* **Interest:** Michael Cameron, patfogarty, @chopmo, @hby
 
 ---
 
@@ -64,7 +64,7 @@ First half of the session will be presentation about GraphQL and graphql-clj, se
 
 * **Hosted by:** Will Byrd
 * **Description:** I've been working with biochemists at Stanford and Harvard, providing pro bono software engineering help for their research on glycobiology, which I hope will eventually help my friends and their son (http://matt.might.net/articles/my-sons-killer/).  I've learned that many labs doing biomedical research--even at prestigious universities--are in desperate need of even basic software engineering expertise.  I suspect others in the Clojure community may be interested in sharing their skills to quicken the pace of biomedical research. 
-* **Interest:** Marshall Thompson, tdaudelin, eggsyntax, patfogarty, @loganmhb, @colinfleming, @erewhon, @jonsmock, @djwhitt
+* **Interest:** Marshall Thompson, tdaudelin, eggsyntax, patfogarty, @loganmhb, @colinfleming, @erewhon, @jonsmock, @djwhitt, @hby
 
 ---
 
@@ -83,7 +83,7 @@ First half of the session will be presentation about GraphQL and graphql-clj, se
 * **Hosted by:** Eric Normand
 * **Description:** This is going to be a workshop-style session where we take a domain you're interested and know something about and turn it into an abstraction using the step-by-step process from Eric Normand's talk. Bring your domain problem and we'll go through the steps. 1. Physical metaphor 2. Construction of meaning 3. Implementation
 
-* **Interest:** jwkoelewijn, patfogarty, @spicytango, @dschmudde, @clojuregeek, @gdeer81
+* **Interest:** jwkoelewijn, patfogarty, @spicytango, @dschmudde, @clojuregeek, @gdeer81, @hby
 
 ---
 
@@ -102,7 +102,7 @@ First half of the session will be presentation about GraphQL and graphql-clj, se
 * **Hosted by:** Hunter Hutchinson
 * **Description:** There are many efficient powerful microprocessors used for robotics and embedded electronics.  There are a large number of extremely cheap ($5 to $30) development boards useful for robotics and "IOT" applications which can run a JVM or NodeJS on Linux, therefore hosting clojure.  Additionally there are many very effecient embedded Scheme compilers and interpreters for MCUs like ARM, Atmel AVR, ESP8266 and PIC.  Please bring your hardware and show off.  Let's discuss what people have done and hope to do with embedded lisps.
 
-* **Interest:**: @dschmudde, @loganmhb
+* **Interest:**: @dschmudde, @loganmhb, @hby
 
 ---
 
@@ -112,7 +112,7 @@ First half of the session will be presentation about GraphQL and graphql-clj, se
 * **Hosted by:** Kim Kinnear
 * **Description:** Do you care how your code looks?  Would you like to see more of your code in your editor window, and have it still look good?  Come hear about zprint, a new pretty printing library for Clojure and Clojurescript code and data. I'll spend a few minutes at the beginning showing you what zprint can do for you and pointing out some of its useful features that you might miss. I will also briefly discuss how to configure it (and how to figure out what you configured).  After that, I'll be soliciting input about how you think Clojure(script) code should look and be collecting ideas for future improvements to zprint.
 
-* **Interest:** @chopmo, @colinfleming
+* **Interest:** @chopmo, @colinfleming, @hby
 
 ---
 
