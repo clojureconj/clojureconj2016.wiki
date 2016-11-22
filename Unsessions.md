@@ -46,7 +46,7 @@ This wiki page is for suggestions for Clojure/conj 2016 "Unsessions". Unsessions
 
 First half of the session will be presentation about GraphQL and graphql-clj, second half will be live demo and hands on workshop to get you started with GraphQL in about 15 minutes. 
 
-* **Interest:** Michael Cameron, patfogarty, @chopmo, @hby
+* **Interest:** Michael Cameron, patfogarty, @chopmo, @hby, @cldwalker
 
 ---
 
@@ -64,7 +64,7 @@ First half of the session will be presentation about GraphQL and graphql-clj, se
 
 * **Hosted by:** Will Byrd
 * **Description:** I've been working with biochemists at Stanford and Harvard, providing pro bono software engineering help for their research on glycobiology, which I hope will eventually help my friends and their son (http://matt.might.net/articles/my-sons-killer/).  I've learned that many labs doing biomedical research--even at prestigious universities--are in desperate need of even basic software engineering expertise.  I suspect others in the Clojure community may be interested in sharing their skills to quicken the pace of biomedical research. 
-* **Interest:** Marshall Thompson, tdaudelin, eggsyntax, patfogarty, @loganmhb, @colinfleming, @erewhon, @jonsmock, @djwhitt, @hby, @dewittium
+* **Interest:** Marshall Thompson, tdaudelin, eggsyntax, patfogarty, @loganmhb, @colinfleming, @erewhon, @jonsmock, @djwhitt, @hby, @dewittium, @cldwalker
 
 ---
 
