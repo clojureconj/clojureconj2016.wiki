@@ -6,18 +6,6 @@ This wiki page is for suggestions for Clojure/conj 2016 "Unsessions". Unsessions
 
 ---
 
-## Template
-
-
-<a name="anchor"/>
-## Title
-
-* **Hosted by:** ...
-* **Description:** ...
-* **Interest:** Add your ID here if interested
-
----
-
 ## Proposals
 
 <a name="cursive"/>
@@ -86,7 +74,7 @@ First half of the session will be presentation about GraphQL and graphql-clj, se
 * **Interest:** jwkoelewijn, patfogarty, @spicytango, @dschmudde, @clojuregeek, @gdeer81, @hby
 
 ---
-
+<a name="cryptography"/>
 ## Cryptography & Security
 
 * **Hosted by:** Michael Swieton
@@ -96,7 +84,7 @@ First half of the session will be presentation about GraphQL and graphql-clj, se
 
 
 ---
-
+<a name="embedded"/>
 ## Embedded Clojure and Lisps
 
 * **Hosted by:** Hunter Hutchinson
