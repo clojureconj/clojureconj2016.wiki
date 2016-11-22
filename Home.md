@@ -70,6 +70,7 @@ Google to find their current locations, also can check on twitter!
 
 ### Coffee
 * [Houndstooth](http://www.houndstoothcoffee.com/contact/) - Walkable. Excellent coffee, some of the best in town.
+* [Fleet](http://www.fleetcoffee.com/) - Slight trip. Previous evangelist from Cuvee, a local roaster, opens up his own shop serving Madcap, Olympia and other specialty roasters. Features a drink including fruity pebbles along with excellent espresso and filter coffees.
 
 ### Music
 
