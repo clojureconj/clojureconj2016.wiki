@@ -92,7 +92,7 @@ Google to find their current locations, also can check on twitter!
 * [Oasis Austin](http://oasis-austin.com/) - if you have a car, this is worth the drive. You won't believe you are in Texas anymore.
 * [Texas Hill Country Wineries](http://texaswinetrail.com/map) - if you have a car, 3-5 hours this is a treat. I've been to [Duchmans](http://texaswinetrail.com/wineries/duchman-family-winery).
 * [LBJ Presidential Library](http://www.lbjlibrary.org/) - driveable 
-
+* [Zilker Park](http://zilkerpark.org/) - Giant walking/running/biking park, inside city limits
 
 ### Shopping
 * [Tears of Joy](http://www.tearsofjoysauces.com/) - downtown, Hot Sauce Shop
