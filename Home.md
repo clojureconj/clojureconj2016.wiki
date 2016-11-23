@@ -12,6 +12,7 @@ Google to find their current locations, also can check on twitter!
 * [Arlo's](http://www.arlostruck.com/) - vegan comfort food
 * My Thai Mom - small truck, at 1006 Congress Ave, Austin, TX 78701
 * [Garbo's](http://garboslobsteratx.com/trucks.html) - Lobster rolls
+* [Chuy's Tex Mex](https://www.chuys.com/locations/austin/barton-springs)
 
 #### BBQ
 * [Cooper's](http://coopersbbqaustin.com/) - Downtown, Large variety of meats, neat indoor seating.
@@ -51,6 +52,7 @@ Google to find their current locations, also can check on twitter!
 * [Death Metal Pizza](http://www.hoeksdeathmetalpizza.com/) - Pizza! Death Metal!
 * [Via 313](http://via313.com) and [Home Slice Pizza](http://homeslicepizza.com) - The Top Two [best pizza in Texas](http://www.onlyinyourstate.com/texas/12-pizza-joints-tx/)!
 * [Gino's East](http://www.ginoseast.com/locations/austin#home) - straight from Chicago to Austin's 6th street, get the sausage :)
+* [Frank and Angies](http://www.hutsfrankandangies.com)
 
 #### Kosher
 [List of kosher places in Austin](http://www.chabadaustin.com/kosher-in-austin.html):
@@ -62,6 +64,7 @@ Google to find their current locations, also can check on twitter!
 ### Unique places
 * [Frank's](http://hotdogscoldbeer.com/) - Speciality hotdogs (including a legit Chicago Dog), vegan and gluten free options. 
 * [Casino El Camino](http://casinoelcamino.net/) - Burgers. Big ones.
+* [Huts](http://www.hutsfrankandangies.com)
 
 ### Drinks
 * [Cu29](http://cu29cocktailbar.com/) - Nice place, not too loud. If you love Bacon, try the [HAWAIIAN ROSE](http://drinks.seriouseats.com/2013/08/brisket-infused-bourbon-turkey-gin-cu29-cocktail-bar-austin-texas-slideshow.html)
@@ -77,6 +80,7 @@ Google to find their current locations, also can check on twitter!
 
 * [Elephant Room](http://elephantroom.com) - Jazz, About 3 blocks from the Hilton.
 * [Saxon Pub](http://thesaxonpub.com/) - Driveable/rideshare/bus, classic Austin place; great sound; lively; many popular acts play here
+* [Antone's - Home of the Blues](http://www.antonesnightclub.com)
 * 6th Street, many bars up and down this street play live music.
 
 ### Sights and Things to Do
