@@ -20,6 +20,7 @@ Google to find their current locations, also can check on twitter!
 * [Stubbs](http://www.stubbsaustin.com/) - Downtown, Live music and great BBQ
 * [Lambert's](http://www.lambertsaustin.com/) - Downtown, Pricey, but delicious gourmet BBQ
 * [The Salt Lick](http://saltlickbbq.com/) - Driftwood (30 minute drive), Epic open pit BBQ in the heart of beautiful Central Texas hill country.
+* [The Salt Lick - Round Rock location](http://saltlickbbq.com/round-rock-menu/) - 30 min drive straight up 35 then take a right at RR. Come in the Spring and eat BBQ and see a RR Express Triple-A baseball game right beside Salt Lick.
 * [Iron Works](http://ironworksbbq.com/) - Good BBQ, walkable
 
 #### Tex-Mex
