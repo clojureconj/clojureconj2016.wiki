@@ -4,7 +4,7 @@ This wiki page is for suggestions for Clojure/conj 2016 "Unsessions". Unsessions
 * Where: Hilton Austin
 * Equipment: Projectors and screens will be available in all but the last room
 
-| Time | Room 1 (AV) | Room 2 (AV) | Room 3 (AV) | Room 4 (no AV) |
+| Time | Salon H (AV) | Salon J (AV) | 615AB (AV) | Salon K (no AV) |
 |--:|:--:|:--:|:--:|:--:|
 |7:30 pm| [Altruism Engineering](#altruism-engineering) | [Cursive](#cursive) | [Embedded Clojure and Lisps](#embedded) | [Cryptography & Security](#cryptography) |
 |8:30 pm| [Software eng support for scientists](#softwareengineeringsupportforscientists) | [Use GraphQL for your API with graphql-clj](#graphql-clj) | [zprint](#zprint) | [Writing bots for Zetawar](#zetawar) |
