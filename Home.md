@@ -103,6 +103,10 @@ Google to find their current locations, also can check on twitter!
 * [Tears of Joy](http://www.tearsofjoysauces.com/) - downtown, Hot Sauce Shop
 * [Cowboy Boots](http://www.allensboots.com/boot-stores) - driveable, Go home with some boots :)
 
+### Theatre
+* [Long Center](http://thelongcenter.org) - Present Laughter is showing during Conj.  http://thelongcenter.org/event/present-laughter/
+
+
 ### Getting around Austin
 No Uber or Lyft, but we have many quality alternatives:
 
