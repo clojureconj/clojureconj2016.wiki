@@ -86,7 +86,7 @@ Google to find their current locations, also can check on twitter!
 
 ### Sights and Things to Do
 
-* [State Capital](https://en.wikipedia.org/wiki/Texas_State_Capitol) - Iconic with beautiful interiors.
+* [State Capitol](https://en.wikipedia.org/wiki/Texas_State_Capitol) - Iconic with beautiful interiors.
 * [Austin Duck Adventures](http://austinducks.com/) - A Bus .. that drives into the water! 
 * [Austin Double Decker Bus Tours](http://doubledeckeraustin.com/) - Great for Photographers.
 * [Boat Tours](http://www.capitalcruises.com/) - also rent canoes, standup paddles, kayaks.
