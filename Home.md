@@ -41,7 +41,7 @@ Google to find their current locations, also can check on twitter!
 * [Easy Tiger](http://easytigeraustin.com/) Coffee, Bread, Pastries in the morning
 
 #### Great food and beverages
-* [Eurekas](http://www.eurekarestaurantgroup.com/) - Downtown, Burgers, Beer and 45 Whiskeys. Prides itself on scratch made food.
+* [Eurekas](http://www.eurekarestaurantgroup.com/) - Downtown, Burgers, Beer and 45 Whiskeys. Prides itself on scratch made food. They even make their own ketchup!
 * [B.D. Rileys](https://bdrileys.com/) - Downtown, Irish Pub and Restaurant, Corned Beef, Beer, Whiskey
 * [Central Market Cafe] (http://www.centralmarket.com/location.aspx) - Local grocery store with a nice casual cafe that caters to all dietary needs. Lots of free samples in the store too.
 
