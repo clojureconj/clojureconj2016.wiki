@@ -44,6 +44,7 @@ Google to find their current locations, also can check on twitter!
 * [Eurekas](http://www.eurekarestaurantgroup.com/) - Downtown, Burgers, Beer and 45 Whiskeys. Prides itself on scratch made food. They even make their own ketchup!
 * [B.D. Rileys](https://bdrileys.com/) - Downtown, Irish Pub and Restaurant, Corned Beef, Beer, Whiskey
 * [Central Market Cafe] (http://www.centralmarket.com/location.aspx) - Local grocery store with a nice casual cafe that caters to all dietary needs. Lots of free samples in the store too.
+* [Gus's Fried Chicken](http://gusfriedchicken.com/austin-texas-location/) - 6min walk, awesome fried chicken!
 
 #### Vegan
 * list of [vegan friendly restaurants](https://lazysmurf.wordpress.com/austin-sxsw-vegan-guide/) - Alot of places are fairly vegan friendly
