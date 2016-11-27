@@ -12,7 +12,7 @@ Google to find their current locations, also can check on twitter!
 * [Arlo's](http://www.arlostruck.com/) - vegan comfort food
 * My Thai Mom - small truck, at 1006 Congress Ave, Austin, TX 78701
 * [Garbo's](http://garboslobsteratx.com/trucks.html) - Lobster rolls
-* [Chuy's Tex Mex](https://www.chuys.com/locations/austin/barton-springs)
+
 
 #### BBQ
 * [Cooper's](http://coopersbbqaustin.com/) - Downtown, Large variety of meats, neat indoor seating.
