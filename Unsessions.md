@@ -8,7 +8,7 @@ This wiki page is for suggestions for Clojure/conj 2016 "Unsessions". Unsessions
 |--:|:--:|:--:|:--:|:--:|
 |7:30 pm| [Altruism Engineering](#altruism-engineering) | [Cursive](#cursive) | [Embedded Clojure and Lisps](#embedded) | [Cryptography & Security](#cryptography) |
 |8:30 pm| [Software eng support for scientists](#softwareengineeringsupportforscientists) | [Use GraphQL for your API with graphql-clj](#graphql-clj) | [zprint](#zprint) | [Writing bots for Zetawar](#zetawar) |
-|9:30 pm| [DIY Nanotech](#diynanotech) | [Building Composable Abstractions Workshop](#building-composable-abstractions-workshop) | [The Tech of ClojureBridge](#clojurebridge) | OPEN |
+|9:30 pm| [DIY Nanotech](#diynanotech) | [Building Composable Abstractions Workshop](#building-composable-abstractions-workshop) | OPEN | OPEN |
 ---
 
 ## Proposals
@@ -40,15 +40,6 @@ This wiki page is for suggestions for Clojure/conj 2016 "Unsessions". Unsessions
 First half of the session will be presentation about GraphQL and graphql-clj, second half will be live demo and hands on workshop to get you started with GraphQL in about 15 minutes. 
 
 * **Interest:** Michael Cameron, patfogarty, @chopmo, @hby, @cldwalker, @khiemlam, @jwalsh
-
----
-
-<a name="clojurebridge"/>
-## The Tech of ClojureBridge
-
-* **Hosted by:** Nola
-* **Description:** ClojureBridge has currently 4 different workshop projects, come and see demos of each and help brainstorm more ideas for fun projects. 
-* **Interest:** @spicytango, @doriancb
 
 ---
 
