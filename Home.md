@@ -71,7 +71,7 @@ Google to find their current locations, also can check on twitter!
 ### Drinks
 * [Cu29](http://cu29cocktailbar.com/) - Nice place, not too loud. If you love Bacon, try the [HAWAIIAN ROSE](http://drinks.seriouseats.com/2013/08/brisket-infused-bourbon-turkey-gin-cu29-cocktail-bar-austin-texas-slideshow.html)
 * [Gingerman](http://thegingerman.com/austin/) -  walkable, 50 unique beers on tap from around the world, literally a wall of taps! Nice outdoor seating.
-* [Easy Tiger](http://easytigeraustin.com/) - Beer and Bake shop, nice outdoor seating. Sandwiches, sausages, cheese plates at lunch & dinner.
+* [Easy Tiger](http://easytigeraustin.com/) - Beer and Bake shop, nice outdoor seating. Sandwiches, sausages, cheese plates at lunch & dinner. This is a calmer part of 6th street and they have ping pong tables outdoors by the creek. 
 * [Rainey Street](https://www.google.com/maps/place/Rainey+St,+Austin,+TX+78701/@30.2614054,-97.740771,17z/data=!4m5!3m4!1s0x8644b5abd2d6eecb:0x681ac69d804a2038!8m2!3d30.2579117!4d-97.7390973) - Walkable. A dozen or so bars all in a row. 
 
 ### Coffee
