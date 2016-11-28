@@ -86,7 +86,7 @@ First half of the session will be presentation about GraphQL and graphql-clj, se
 * **Hosted by:** Hunter Hutchinson
 * **Description:** There are many efficient powerful microprocessors used for robotics and embedded electronics.  There are a large number of extremely cheap ($5 to $30) development boards useful for robotics and "IOT" applications which can run a JVM or NodeJS on Linux, therefore hosting clojure.  Additionally there are many very effecient embedded Scheme compilers and interpreters for MCUs like ARM, Atmel AVR, ESP8266 and PIC.  Please bring your hardware and show off.  Let's discuss what people have done and hope to do with embedded lisps.
 
-* **Interest:**: @dschmudde, @loganmhb, @hby
+* **Interest:**: @dschmudde, @loganmhb, @hby, @joshaaronjones
 
 ---
 
