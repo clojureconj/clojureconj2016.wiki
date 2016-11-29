@@ -110,7 +110,7 @@ First half of the session will be presentation about GraphQL and graphql-clj, se
 
 ---
 
-<a name="polya-problems">
+<a name="polya-problems"/>
 ## Polya Problems -- Collecting Practical Challenges for Clojure Students and Teachers
 
 * **Hosted by:** Conor White-Sullivan
