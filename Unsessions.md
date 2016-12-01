@@ -8,7 +8,7 @@ This wiki page is for suggestions for Clojure/conj 2016 "Unsessions". Unsessions
 |--:|:--:|:--:|:--:|:--:|
 |7:30 pm| [Altruism Engineering](#altruism-engineering) | [Cursive](#cursive) | [Embedded Clojure and Lisps](#embedded) | [Cryptography & Security](#cryptography) |
 |8:30 pm| [Software eng support for scientists](#softwareengineeringsupportforscientists) | [Use GraphQL for your API with graphql-clj](#graphql-clj) | [zprint](#zprint) | [Writing bots for Zetawar](#zetawar) |
-|9:30 pm| [DIY Nanotech](#diynanotech) | [Building Composable Abstractions Workshop](#building-composable-abstractions-workshop) | [Polya Problems](#polya-problems) | OPEN |
+|9:30 pm| [DIY Nanotech](#diynanotech) | [Building Composable Abstractions Workshop](#building-composable-abstractions-workshop) | [Polya Problems](#polya-problems) | ClojureScript and React Native (#cljsrn) |
 ---
 
 ## Proposals
@@ -117,4 +117,11 @@ First half of the session will be presentation about GraphQL and graphql-clj, se
 * **Description:** When does a situation call for use of transducers? When should you be using core.async? core.logic? core.matrix? One of the best ways to test your understanding of a concept is to try to formulate a word problem that requires its use. Let's do that. <a href="www.4Clojure.com">4Clojure</a> is a great resource many have used to get started in Clojure, but what if we had a similar resource for practicing more practical problems, and seeing how others might solve them? In this session, we'll work together to generate a collection of simple real-world problems that can be used to help developers at a variety of skill levels learn new concepts. At the very least we can publish these problems, perhaps we could do more.
 
 * **Interest:** @timothypratley, @djwhitt, @dewittium, @0x1b
+
+<a name="cljsrn"/>
+## ClojureScript and React Native
+
+* **Hosted by:** Gabriel Horner
+* **Description:** ClojureScript and React Native are a promising stack for building mobile apps. I'll share my experiences building a basic OCR app using this stack that runs on android and ios. Come by to share your experiences or just learn about the possibilities!
+* **Interest:** @cldwalker
 
