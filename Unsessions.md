@@ -48,7 +48,7 @@ First half of the session will be presentation about GraphQL and graphql-clj, se
 
 * **Hosted by:** Will Byrd
 * **Description:** I've been working with biochemists at Stanford and Harvard, providing pro bono software engineering help for their research on glycobiology, which I hope will eventually help my friends and their son (http://matt.might.net/articles/my-sons-killer/).  I've learned that many labs doing biomedical research--even at prestigious universities--are in desperate need of even basic software engineering expertise.  I suspect others in the Clojure community may be interested in sharing their skills to quicken the pace of biomedical research. 
-* **Interest:** Marshall Thompson, tdaudelin, eggsyntax, patfogarty, @loganmhb, @colinfleming, @erewhon, @jonsmock, @djwhitt, @hby, @dewittium, @cldwalker, @jwalsh, @richhickey, @timothypratley, @benkamphaus
+* **Interest:** Marshall Thompson, tdaudelin, eggsyntax, patfogarty, @loganmhb, @colinfleming, @erewhon, @jonsmock, @djwhitt, @hby, @dewittium, @cldwalker, @jwalsh, @richhickey, @timothypratley, @benkamphaus, @0x1b
 
 ---
 
@@ -86,7 +86,7 @@ First half of the session will be presentation about GraphQL and graphql-clj, se
 * **Hosted by:** Hunter Hutchinson
 * **Description:** There are many efficient powerful microprocessors used for robotics and embedded electronics.  There are a large number of extremely cheap ($5 to $30) development boards useful for robotics and "IOT" applications which can run a JVM or NodeJS on Linux, therefore hosting clojure.  Additionally there are many very effecient embedded Scheme compilers and interpreters for MCUs like ARM, Atmel AVR, ESP8266 and PIC.  Please bring your hardware and show off.  Let's discuss what people have done and hope to do with embedded lisps.
 
-* **Interest:**: @dschmudde, @loganmhb, @hby, @joshaaronjones
+* **Interest:**: @dschmudde, @loganmhb, @hby, @joshaaronjones, @0x1b
 
 ---
 
@@ -116,5 +116,5 @@ First half of the session will be presentation about GraphQL and graphql-clj, se
 * **Hosted by:** Conor White-Sullivan
 * **Description:** When does a situation call for use of transducers? When should you be using core.async? core.logic? core.matrix? One of the best ways to test your understanding of a concept is to try to formulate a word problem that requires its use. Let's do that. <a href="www.4Clojure.com">4Clojure</a> is a great resource many have used to get started in Clojure, but what if we had a similar resource for practicing more practical problems, and seeing how others might solve them? In this session, we'll work together to generate a collection of simple real-world problems that can be used to help developers at a variety of skill levels learn new concepts. At the very least we can publish these problems, perhaps we could do more.
 
-* **Interest:** @timothypratley, @djwhitt, @dewittium
+* **Interest:** @timothypratley, @djwhitt, @dewittium, @0x1b
 
