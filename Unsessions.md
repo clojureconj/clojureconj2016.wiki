@@ -18,7 +18,7 @@ This wiki page is for suggestions for Clojure/conj 2016 "Unsessions". Unsessions
 
 * **Hosted by:** Colin Fleming
 * **Description:** Cursive is a Clojure development plugin to IntelliJ. Want to know what Cursive is all about, or already using it and have questions? Come along for some feature demos and get all your questions answered.
-* **Interest:** patfogarty, @spicytango, @dewittium
+* **Interest:** patfogarty, @spicytango, @dewittium, @danidou
 
 ---
 
@@ -39,7 +39,7 @@ This wiki page is for suggestions for Clojure/conj 2016 "Unsessions". Unsessions
 
 First half of the session will be presentation about GraphQL and graphql-clj, second half will be live demo and hands on workshop to get you started with GraphQL in about 15 minutes. 
 
-* **Interest:** Michael Cameron, patfogarty, @chopmo, @hby, @cldwalker, @khiemlam, @jwalsh
+* **Interest:** Michael Cameron, patfogarty, @chopmo, @hby, @cldwalker, @khiemlam, @jwalsh, @danidou
 
 ---
 
