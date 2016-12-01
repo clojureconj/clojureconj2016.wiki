@@ -8,7 +8,7 @@ This wiki page is for suggestions for Clojure/conj 2016 "Unsessions". Unsessions
 |--:|:--:|:--:|:--:|:--:|
 |7:30 pm| [Altruism Engineering](#altruism-engineering) | [Cursive](#cursive) | [Embedded Clojure and Lisps](#embedded) | [Cryptography & Security](#cryptography) |
 |8:30 pm| [Software eng support for scientists](#softwareengineeringsupportforscientists) | [Use GraphQL for your API with graphql-clj](#graphql-clj) | [zprint](#zprint) | [Writing bots for Zetawar](#zetawar) |
-|9:30 pm| [DIY Nanotech](#diynanotech) | [Building Composable Abstractions Workshop](#building-composable-abstractions-workshop) | [Polya Problems](#polya-problems) | ClojureScript and React Native (#cljsrn) |
+|9:30 pm| [DIY Nanotech](#diynanotech) | [Building Composable Abstractions Workshop](#building-composable-abstractions-workshop) | [Polya Problems](#polya-problems) | [ClojureScript and React Native](#cljsrn) |
 ---
 
 ## Proposals
