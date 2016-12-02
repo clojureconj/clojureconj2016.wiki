@@ -122,6 +122,7 @@ First half of the session will be presentation about GraphQL and graphql-clj, se
 ## ClojureScript and React Native
 
 * **Hosted by:** Gabriel Horner
+* **Guide:** https://gist.github.com/cldwalker/3043504e79c389bec5ebd2a4f4fa8a57
 * **Description:** ClojureScript and React Native are a promising stack for building mobile apps. I'll share my experiences building a basic OCR app using this stack that runs on android and ios. Come by to share your experiences or just learn about the possibilities!
 * **Interest:** @cldwalker
 
