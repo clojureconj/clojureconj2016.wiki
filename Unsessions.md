@@ -28,6 +28,7 @@ This wiki page is for suggestions for Clojure/conj 2016 "Unsessions". Unsessions
 * **Hosted by:** Richard Möhn
 * **Description:** I will take 15 minutes to tell you the story of Norbert the engineer who engineered his altruism. He starts out by stating the problem X: **How can I maximally and measurably improve the lives of other people with the resources I have and in a way that fits with my life?** Norbert applies engineering principles to solve this problem and take action. (Hint: The solution will be far from “exchange the lightbulbs in my house”, “volunteer with filling sandbags for hurricane damage prevention”, or “donate to the Salvation Army”.) Then you'll join in: together we will see how to branch out from Norbert's story to find solutions to X for everyone individually. Let's put the Clojure community in the lead for more altruism in tech!
 * **Interest:** Michael Cameron, tdaudelin, eggsyntax, patfogarty, eigenhombre, @dschmudde, @loganmhb, @doriancb, @chopmo, @colinfleming, @khiemlam, @benkamphaus
+* [Slides and more info](http://cloj.de/conj)
 
 ---
 
